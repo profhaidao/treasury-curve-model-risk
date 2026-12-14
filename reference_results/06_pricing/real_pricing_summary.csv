@@ -1,0 +1,5 @@
+﻿instrument,common_valid_dates,mean_model_range_per100,P95_model_range_per100,max_model_range_per100,label
+coupon15_4pct,9199,1.0420941676576823,2.0464608613256234,2.9982658202158774,"range is model disagreement, not a confidence interval or known error"
+coupon15_8pct,9199,1.202957158538609,2.367447895472394,3.399631574779363,"range is model disagreement, not a confidence interval or known error"
+coupon25_4pct,8205,0.7179361316193086,1.5016475976247874,2.7943460248911975,"range is model disagreement, not a confidence interval or known error"
+zero15,9199,0.8938002015340802,1.7376591118164997,2.5969000656523704,"range is model disagreement, not a confidence interval or known error"
